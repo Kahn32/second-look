@@ -1,0 +1,13 @@
+.venv/
+data/
+cache/
+runs/
+weights/
+*.mp4
+*.pt
+.env
+__pycache__/
+.pytest_cache/
+results_real/
+
+.DS_Store
