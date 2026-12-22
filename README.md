@@ -95,20 +95,6 @@ Pooled over dev and locked (195 held-out questions), first-look uncertainty agai
 
 AUROC of the calibrated top-two margin, with 95% intervals from a bootstrap over videos.
 
-## What to be careful about
-
-- The event counts are small, between 6 and 24 positives per cell. The split between fixes and breaks also
-  differs between the two held-out halves: on dev, second looks broke about as many answers as they fixed,
-  and on the locked split they mostly fixed them. The ranking result holds on both. The size of the
-  retry-budget gain does not.
-- The 2.2B model leans on the question text a lot. On 20 pilot questions, removing the frames entirely did
-  about as well as showing them. A model that relies on vision more might behave differently.
-- One question per video, Detective task only, BlackSwan validation videos (CC BY-NC-SA 4.0).
-- Timings come from one laptop. During the long extraction runs, macOS pushed the model into swap, so
-  per-call latencies logged there are inflated. The serving numbers above come from a separate clean run.
-- Qwen2.5-VL-3B is wired in and passes the same checks, but it didn't fit in memory at full precision
-  alongside everything else, so it isn't in the results.
-
 ## Running it
 
 ```bash
